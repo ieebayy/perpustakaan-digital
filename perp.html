@@ -1,0 +1,227 @@
+<!doctype html>
+
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perpustakaan Digital</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --secondary: #6366f1;
+      --bg: #f9fafb;
+      --text: #111827;
+      --muted: #6b7280;
+      --card: #ffffff;
+    }* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--card);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--primary);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+  margin: 0 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: var(--primary);
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 32px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  border-radius: 0 0 40px 40px;
+}
+.hero-text {
+  flex: 1 1 400px;
+  padding-right: 20px;
+}
+.hero-text h1 {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+.hero-text p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.search-box {
+  background: white;
+  border-radius: 30px;
+  display: flex;
+  overflow: hidden;
+  max-width: 400px;
+}
+.search-box input {
+  border: none;
+  padding: 10px 16px;
+  flex: 1;
+  outline: none;
+  font-size: 15px;
+}
+.search-box button {
+  background: var(--primary);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.search-box button:hover {
+  background: var(--secondary);
+}
+
+main {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h2.section-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  border-left: 6px solid var(--primary);
+  padding-left: 10px;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: 0.3s;
+}
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+.book-cover {
+  background: #eef2ff;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 18px;
+}
+.book-info {
+  padding: 16px;
+}
+.book-info h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.book-info p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--card);
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+  color: var(--muted);
+  margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-text {
+    padding: 0;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">📚 Perpustakaan Digital</div>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#koleksi">Koleksi</a>
+      <a href="#kategori">Kategori</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>  <section class="hero" id="beranda">
+    <div class="hero-text">
+      <h1>Selamat Datang di Perpustakaan Digital</h1>
+      <p>Temukan berbagai koleksi buku menarik yang siap menginspirasi Anda setiap hari.</p>
+      <div class="search-box">
+        <input type="text" placeholder="Cari judul atau penulis...">
+        <button>Cari</button>
+      </div>
+    </div>
+  </section>  <main>
+    <section id="koleksi">
+      <h2 class="section-title">Koleksi Buku</h2>
+      <div class="book-grid">
+        <div class="book-card">
+          <div class="book-cover">Fiksi</div>
+          <div class="book-info">
+            <h3>Langit Senja</h3>
+            <p>oleh N. Aditya</p>
+          </div>
+        </div>
+        <div class="book-card">
+          <div class="book-cover">Teknologi</div>
+          <div class="book-info">
+            <h3>Pemrograman Modern</h3>
+            <p>oleh A. Wirawan</p>
+          </div>
+        </div>
+        <div class="book-card">
+          <div class="book-cover">Sejarah</div>
+          <div class="book-info">
+            <h3>Jejak Nusantara</h3>
+            <p>oleh M. Hidayat</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>  <footer>
+    <p>© 2025 Perpustakaan Digital. Semua hak dilindungi.</p>
+  </footer>
+</body>
+</html>
